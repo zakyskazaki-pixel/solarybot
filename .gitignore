@@ -1,2 +1,4 @@
-token.py
+config.py
 .vs/
+__pycache__/
+solary.db
